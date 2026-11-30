@@ -105,15 +105,19 @@ def build(window_days):
             "expires_at": int(r["last_seen"] + window_days * 86400),
         })
 
+    observed = sorted({r["ip"] for r in rows
+                       if r["ip"] not in WHITELIST and is_public(r["ip"])})
     entries.sort(key=lambda e: (-e["score"], -e["last_seen"]))
-    return entries, now
+    return entries, now, observed
 
 
-def write_outputs(entries, now, window_days):
+def write_outputs(entries, now, window_days, observed):
     os.makedirs(OUT, exist_ok=True)
     ips = [e["ip"] for e in entries]
     with open(os.path.join(OUT, "blocklist.txt"), "w") as f:
         f.write("\n".join(ips) + "\n")
+    with open(os.path.join(OUT, "observed.txt"), "w") as f:
+        f.write("\n".join(observed) + "\n")
     with open(os.path.join(OUT, "blocklist.csv"), "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["ip", "score", "confidence", "country", "asn", "events",
@@ -158,9 +162,9 @@ def main():
     ap.add_argument("--window", type=int, default=DEFAULT_WINDOW)
     ap.add_argument("--print", action="store_true")
     args = ap.parse_args()
-    entries, now = build(args.window)
-    ips = write_outputs(entries, now, args.window)
-    print("[blocklist] %d entries -> %s" % (len(entries), OUT))
+    entries, now, observed = build(args.window)
+    ips = write_outputs(entries, now, args.window, observed)
+    print("[blocklist] %d entries (%d observed) -> %s" % (len(entries), len(observed), OUT))
     if args.print:
         print("\n".join(ips[:20]))
 

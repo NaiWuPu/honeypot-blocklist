@@ -15,7 +15,8 @@
 
 | 文件 | 说明 |
 |---|---|
-| `dist/blocklist.txt` | 纯 IP，一行一个，直接给 ipset / 防火墙 |
+| `dist/blocklist.txt` | 评分后的纯 IP，一行一个，直接给 ipset / 防火墙 |
+| `dist/observed.txt` | 所有被观测到发起认证的 IP（未评分，仅参考） |
 | `dist/blocklist.json` | 带元数据，适合程序消费 |
 | `dist/blocklist.csv` | 表格 |
 | `dist/blocklist.ipset` | `ipset restore` 格式 |

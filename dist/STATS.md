@@ -1,6 +1,6 @@
 # 统计
 
-- 生成时间：2026-11-30 14:01:21
+- 生成时间：2026-11-30 14:02:32
 - 窗口：30 天
 - 条目：152（high 6 / medium 146）
 
@@ -12,8 +12,8 @@
 - South Korea: 12
 - Russian Federation: 10
 - United States: 10
-- Singapore: 7
 - Netherlands: 7
+- Singapore: 7
 - Sweden: 5
 - Ethiopia: 4
 
