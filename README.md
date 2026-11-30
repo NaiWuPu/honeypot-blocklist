@@ -54,13 +54,22 @@ nft add rule inet filter input ip saddr @honeyblock counter drop
 
 ### 订阅地址
 
+GitHub raw：
+
 ```
-https://raw.githubusercontent.com/<you>/honeypot-blocklist/main/dist/blocklist.txt
+https://raw.githubusercontent.com/NaiWuPu/honeypot-blocklist/main/dist/blocklist.txt
+```
+
+国内访问 raw 可能被墙，用 jsDelivr 镜像：
+
+```
+https://cdn.jsdelivr.net/gh/NaiWuPu/honeypot-blocklist@main/dist/blocklist.txt
 ```
 
 ## 自动更新
 
-`honeypot-blocklist.timer` 每天 04:17 重新生成并应用；`push.sh` 负责提交到 GitHub。
+服务器上的 `honeypot-blocklist.timer` 每天 04:17 重新生成并应用，`push.sh` 提交并推送。
+本机到 `github.com:443` 被墙，Git 走 `ssh.github.com:443`（部署密钥）；API 发布可用 `publish_api.py`。
 
 ## 误封 & 免责
 
