@@ -33,4 +33,3 @@ if ! "$IPTABLES" -C INPUT -m set --match-set "$SET" src -m conntrack --ctstate N
 fi
 
 echo "[blocklist] applied $n entries to ipset $SET (ttl $TTL)"
-"$IPSET" list "$SET" | tail -n +1 | head -1
