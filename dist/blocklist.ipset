@@ -1,10 +1,12 @@
 add honeyblock 222.221.107.229 timeout 86400
 add honeyblock 60.213.132.139 timeout 86400
 add honeyblock 43.248.131.128 timeout 86400
+add honeyblock 43.226.79.166 timeout 86400
 add honeyblock 112.3.22.78 timeout 86400
 add honeyblock 8.137.63.239 timeout 86400
 add honeyblock 43.153.151.110 timeout 86400
 add honeyblock 198.199.83.91 timeout 86400
+add honeyblock 201.79.115.55 timeout 86400
 add honeyblock 85.155.15.83 timeout 86400
 add honeyblock 175.167.155.242 timeout 86400
 add honeyblock 146.190.94.165 timeout 86400
@@ -49,6 +51,7 @@ add honeyblock 124.222.151.240 timeout 86400
 add honeyblock 165.245.193.117 timeout 86400
 add honeyblock 77.239.124.162 timeout 86400
 add honeyblock 114.132.63.111 timeout 86400
+add honeyblock 165.245.195.172 timeout 86400
 add honeyblock 118.122.112.184 timeout 86400
 add honeyblock 124.221.121.6 timeout 86400
 add honeyblock 49.235.121.35 timeout 86400
@@ -56,6 +59,7 @@ add honeyblock 123.207.210.2 timeout 86400
 add honeyblock 101.96.193.145 timeout 86400
 add honeyblock 139.155.128.160 timeout 86400
 add honeyblock 77.239.124.118 timeout 86400
+add honeyblock 139.19.117.197 timeout 86400
 add honeyblock 81.70.146.20 timeout 86400
 add honeyblock 43.136.48.162 timeout 86400
 add honeyblock 124.223.19.74 timeout 86400
@@ -125,10 +129,11 @@ add honeyblock 78.128.112.74 timeout 86400
 add honeyblock 163.68.96.21 timeout 86400
 add honeyblock 64.23.250.253 timeout 86400
 add honeyblock 113.53.251.101 timeout 86400
-add honeyblock 172.105.128.12 timeout 86400
+add honeyblock 172.236.228.86 timeout 86400
 add honeyblock 168.144.58.83 timeout 86400
 add honeyblock 45.156.87.144 timeout 86400
 add honeyblock 206.189.89.13 timeout 86400
+add honeyblock 172.236.228.38 timeout 86400
 add honeyblock 177.174.0.3 timeout 86400
 add honeyblock 201.86.42.211 timeout 86400
 add honeyblock 196.189.59.226 timeout 86400
@@ -138,6 +143,7 @@ add honeyblock 172.239.4.105 timeout 86400
 add honeyblock 125.130.102.172 timeout 86400
 add honeyblock 201.79.106.1 timeout 86400
 add honeyblock 167.71.211.250 timeout 86400
+add honeyblock 172.104.11.34 timeout 86400
 add honeyblock 201.86.71.182 timeout 86400
 add honeyblock 189.56.0.19 timeout 86400
 add honeyblock 122.170.99.195 timeout 86400
