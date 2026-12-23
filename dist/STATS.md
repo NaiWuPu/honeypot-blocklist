@@ -1,31 +1,31 @@
 # 统计
 
-- 生成时间：2026-12-23 04:17:03
+- 生成时间：2026-12-24 04:17:02
 - 窗口：30 天
-- 条目：195（high 12 / medium 183）
+- 条目：283（high 13 / medium 270）
 
 ## 国家/地区
 
-- China: 91
-- Singapore: 23
-- United States: 15
-- Netherlands: 13
+- China: 100
+- Singapore: 68
+- United States: 26
+- Netherlands: 15
 - India: 9
-- Germany: 7
-- Romania: 4
-- France: 4
-- Brazil: 4
-- Japan: 2
+- Japan: 8
+- Germany: 8
+- France: 5
+- Indonesia: 5
+- United Kingdom: 5
 
 ## ASN
 
+- AS14061 DigitalOcean, LLC: 48
+- AS45102 Alibaba US Technology Co., Ltd.: 44
 - AS45090 Tencent cloud computing Beijing Co., Ltd.: 43
-- AS14061 DigitalOcean, LLC: 34
 - AS45090 Tencent Cloud Computing Beijing Co., Ltd: 22
-- AS63949 Linode: 11
+- AS63949 Linode: 9
 - AS198364 ROCKET & MARINICA LTD: 5
-- AS48090 TECHOFF SRV LIMITED: 3
-- AS56041 China Mobile Communications Corporation: 3
-- AS4837 China Unicom Shandong province network: 2
-- AS56046 China Mobile Communications Corporation: 2
-- AS47890 TECHOFF SRV LIMITED: 2
+- AS45102 Alibaba Cloud LLC: 5
+- AS37963 Hangzhou Alibaba Advertising Co., Ltd.: 5
+- AS132203 Shenzhen Tencent Computer Systems Company Limited: 4
+- AS45102 Alibaba Cloud - US: 4
